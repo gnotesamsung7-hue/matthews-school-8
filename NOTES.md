@@ -35,4 +35,5 @@ app/                 Android wrapper: MainActivity (WebView), LanBridge (Wi-Fi c
 
 ## Tested / not tested
 - Tested: full game and four simulated phones in a headless browser, QR codes decoded, Java Wi-Fi code over real sockets with 4 phones on one machine.
-- Not tested: the APK build, real phones, real Wi-Fi or hotspot, camera scan on a device, frame rate and sound on a phone.
+- APK build: green on GitHub Actions (30 Dec 2026), signed with the project key.
+- Not tested: real phones, real Wi-Fi or hotspot, camera scan on a device, frame rate and sound on a phone.
