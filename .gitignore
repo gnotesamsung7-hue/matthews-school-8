@@ -1,0 +1,7 @@
+*.jks
+*.keystore
+.env
+secrets*
+build/
+.gradle/
+app/src/main/assets/www/
