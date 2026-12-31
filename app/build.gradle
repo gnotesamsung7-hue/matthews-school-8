@@ -12,7 +12,7 @@ android {
         targetSdk 34
         // Each GitHub build gets a higher number, so a new APK installs over the old one.
         versionCode((System.getenv('GITHUB_RUN_NUMBER') ?: '1') as Integer)
-        versionName "1.1." + (System.getenv('GITHUB_RUN_NUMBER') ?: '0')
+        versionName "1.2." + (System.getenv('GITHUB_RUN_NUMBER') ?: '0')
     }
 
     // Same key on every build, so updates install over the old app and keep your progress.
